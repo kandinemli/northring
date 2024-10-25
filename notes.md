@@ -1,0 +1,3 @@
+# Northring
+
+Working notes.
