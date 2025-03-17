@@ -9,3 +9,7 @@ Private working copy. Not a release.
 Defaults live in `config.json` when that file exists.
 
 Updated 4.
+
+## Tests
+
+No CI. Run whatever is in `scripts/` locally.
